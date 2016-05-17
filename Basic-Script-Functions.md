@@ -41,3 +41,14 @@ render(graphics, player) {
 Now, this is the important part. This function is called by your own script, usually in `tick()`.  
 `graphics` is a [Graphics2D](https://docs.oracle.com/javase/7/docs/api/java/awt/Graphics2D.html) object, you can read its documentation for all the methods.  
 `player` is the player the menu is rendered for. This allows for per-player image customization.  
+
+
+
+### hoverText
+```
+hoverText(player, x, y) {
+}
+```
+This function allows you to display text when a player hovers over the menu item frames.  
+`player` is the player looking at the frame.  
+`x`/`y` is the position of the item frame. For example `0,1` would be the top row, second from the left.
