@@ -21,10 +21,10 @@ function init() {
 var ticks = 0;
 
 function tick() {
-    if (ticks === 10) { // This will call the render function twice every second
+    if (ticks == 10) { // This will call the render function twice every second
         renderer.render();
     }
-    if (tick === 20) { // One second is over
+    if (tick >= 20) { // One second is over
         renderer.refresh(); // Refresh the renderer
 
         ticks = 0; // Reset our counter
