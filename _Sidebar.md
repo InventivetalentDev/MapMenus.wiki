@@ -1,3 +1,4 @@
+* [Commands & Permissions](https://github.com/InventivetalentDev/MapMenus/wiki/Commands-&-Permissions)
 * Menu Scripts
     * [Basic Functions](https://github.com/InventivetalentDev/MapMenus/wiki/Basic-Script-Functions)
     * [Options](https://github.com/InventivetalentDev/MapMenus/wiki/Menu-options)
