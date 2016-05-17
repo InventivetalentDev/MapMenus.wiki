@@ -1,6 +1,6 @@
 # Menu Scripts
 
-## Funcions
+## Functions
 There are a few functions which are called by the plugin:
 
 ### init
