@@ -1,6 +1,6 @@
 # Data & State Storage  
 
-You can use the menus to storage data which will be saved to file.  
+You can use the menus to store data which will be saved to file.  
 
 ## Data
 This is a simple key-value object storage.  
