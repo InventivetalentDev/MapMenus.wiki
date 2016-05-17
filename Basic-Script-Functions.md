@@ -1,6 +1,6 @@
 # Menu Scripts
 
-## Functions
+## Basic Functions
 There are a few functions which are called by the plugin, but you don't need to use any of them (you should, of course, use some or you won't have a menu).  
 Since this is JavaScript, the function's parameters are also optional.
 
