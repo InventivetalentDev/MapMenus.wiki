@@ -1,7 +1,6 @@
 # Menu Scripts
 
-## Basics
-Each menu is a simple JavaScript script.
+## Funcions
 There are a few functions which are called by the plugin:
 
 ### init
