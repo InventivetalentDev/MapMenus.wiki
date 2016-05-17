@@ -9,7 +9,7 @@ menu.addComponent("<File Name>", x, y, width, height, [initArgs]);
 This adds a component in a file.  
 * `File name` is the component file name, without the `.js` extension.  
 * `x` & `y` are the position of the component.  
-* `width' & 'height' are the component dimensions.  
+* `width` & `height` are the component dimensions.  
 * `initArgs` are optional arguments passed to the component's `init` function.  
 * Example:  
  ```
